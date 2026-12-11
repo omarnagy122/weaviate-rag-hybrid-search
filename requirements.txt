@@ -1,0 +1,10 @@
+langchain-core
+weaviate-client
+langchain-weaviate
+sentence-transformers
+langchain-community
+pypdf
+langchain-text-splitters
+langchain-groq
+rank_bm25
+openai
